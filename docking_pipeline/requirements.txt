@@ -1,0 +1,13 @@
+numpy>=1.24
+pandas>=2.0
+requests>=2.31
+rdkit>=2023.9
+meeko>=0.5
+openmm>=8.1
+pdbfixer>=1.9
+openbabel-wheel>=3.1
+spyrmsd>=0.6
+plip>=2.3
+pymol-open-source-whl>=3.0
+matplotlib>=3.8
+pillow>=10.0

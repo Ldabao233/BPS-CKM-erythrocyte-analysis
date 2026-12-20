@@ -1,0 +1,49 @@
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-apple-darwin20
+Running under: macOS Sequoia 15.7.4
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.4-x86_64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.4-x86_64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.0
+
+locale:
+[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/C
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] grid      stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] ragg_1.3.3        data.table_1.16.2 broom_1.0.8       patchwork_1.3.0  
+ [5] Hmisc_5.2-3       qgcomp_2.18.10    ggplot2_3.5.2     dplyr_1.1.4      
+ [9] brant_0.3-0       MASS_7.3-61       survey_4.4-2      survival_3.7-0   
+[13] Matrix_1.7-1     
+
+loaded via a namespace (and not attached):
+ [1] gtable_0.3.6        xfun_0.52           htmlwidgets_1.6.4  
+ [4] lattice_0.22-6      numDeriv_2016.8-1.1 vctrs_0.6.5        
+ [7] tools_4.4.2         generics_0.1.3      sandwich_3.1-1     
+[10] tibble_3.2.1        fansi_1.0.6         cluster_2.1.6      
+[13] pkgconfig_2.0.3     arm_1.15-3          checkmate_2.3.2    
+[16] lifecycle_1.0.4     rootSolve_1.8.2.4   farver_2.1.2       
+[19] stringr_1.5.1       compiler_4.4.2      textshaping_0.4.1  
+[22] munsell_0.5.1       mitools_2.4         carData_3.0-5      
+[25] htmltools_0.5.8.1   htmlTable_2.4.3     Formula_1.2-5      
+[28] tidyr_1.3.1         pillar_1.9.0        car_3.1-3          
+[31] nloptr_2.1.1        rpart_4.1.23        boot_1.3-31        
+[34] abind_1.4-8         nlme_3.1-166        tidyselect_1.2.1   
+[37] digest_0.6.37       stringi_1.8.4       purrr_1.0.2        
+[40] AER_1.2-16          labeling_0.4.3      splines_4.4.2      
+[43] fastmap_1.2.0       colorspace_2.1-1    cli_3.6.3          
+[46] magrittr_2.0.3      base64enc_0.1-3     utf8_1.2.4         
+[49] withr_3.0.2         foreign_0.8-87      scales_1.3.0       
+[52] backports_1.5.0     rmarkdown_2.29      nnet_7.3-19        
+[55] lme4_1.1-35.5       gridExtra_2.3       zoo_1.8-12         
+[58] evaluate_1.0.1      coda_0.19-4.1       knitr_1.50         
+[61] pscl_1.5.9          lmtest_0.9-40       rlang_1.1.4        
+[64] Rcpp_1.0.13-1       glue_1.8.0          DBI_1.2.3          
+[67] rstudioapi_0.17.1   minqa_1.2.8         R6_2.5.1           
+[70] systemfonts_1.1.0  
